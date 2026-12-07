@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI 还原度与显示质量验收"
+  short_description: "对照设计稿检查八类视觉要素，缺少效果图时独立验收显示质量"
+  default_prompt: "使用 $ui-fidelity-review 验收当前界面，逐项核对八类视觉要素，区分还原度与显示质量，列出证据和待补验项。"
